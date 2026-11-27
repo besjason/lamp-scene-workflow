@@ -1,0 +1,17 @@
+{
+  "photo": "../inputs/DEMO/light-effect.png",
+  "recipe": "../local/DEMO/light-recipe.json",
+  "body_bbox": [
+    100,
+    80,
+    900,
+    450
+  ],
+  "exclusion_mask": "../inputs/DEMO/product-protection-mask.png",
+  "blur_source_px": 5,
+  "support_radii": [
+    0.75,
+    0.33
+  ],
+  "note": "Use these fields as the manifest light object only after inspecting actual sources. All source geometry is illustrative."
+}

@@ -1,0 +1,58 @@
+{
+  "sku": "DEMO",
+  "platform": "amazon",
+  "product_type": "flush_mount_ceiling_fan",
+  "diameter_inch": 30,
+  "height_inch": 7.9,
+  "style": "Bohemian",
+  "product_source": "../inputs/DEMO/product.png",
+  "light_source": "../inputs/DEMO/light-effect.png",
+  "composite_product_by_default": true,
+  "requested": [
+    {
+      "kind": "main",
+      "count": 1,
+      "size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "kind": "secondary",
+      "room": "bedroom",
+      "count": 2,
+      "size": [
+        1200,
+        1600
+      ]
+    },
+    {
+      "kind": "secondary",
+      "room": "living",
+      "count": 2,
+      "size": [
+        1200,
+        1600
+      ]
+    },
+    {
+      "kind": "aplus_style_comparison",
+      "room": "bedroom",
+      "count": 2,
+      "size": [
+        1500,
+        900
+      ]
+    },
+    {
+      "kind": "mobile",
+      "count": 2,
+      "size": [
+        900,
+        1500
+      ],
+      "requires_recomposition": true
+    }
+  ],
+  "notes": "Replace this sample list with the user's actual quantities; do not automatically add images."
+}

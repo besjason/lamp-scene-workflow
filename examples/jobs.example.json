@@ -1,0 +1,46 @@
+{
+  "output_root": "../output/DEMO",
+  "product": "../inputs/DEMO/product.png",
+  "product_bbox": [
+    100,
+    80,
+    900,
+    450
+  ],
+  "product_mask": null,
+  "light": null,
+  "jobs": [
+    {
+      "id": "A02",
+      "kind": "pc",
+      "background": "../local/DEMO/bedroom-empty-1500x900.jpg",
+      "output": "work/02-bedroom-1500x900.jpg",
+      "paired_background": "work/02-bedroom-lit-empty-1500x900.jpg",
+      "unlit_background": "../local/DEMO/bedroom-empty-1500x900.jpg",
+      "size": [
+        1500,
+        900
+      ],
+      "body_width": 405,
+      "body_top": 30,
+      "center_x": 750,
+      "ceiling_polyline": [
+        [
+          0,
+          190
+        ],
+        [
+          730,
+          335
+        ],
+        [
+          1500,
+          200
+        ]
+      ],
+      "minimum_clearance": 80,
+      "approved": false,
+      "visual_review": "pending"
+    }
+  ]
+}

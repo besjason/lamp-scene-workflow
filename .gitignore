@@ -1,0 +1,33 @@
+# Local product assets, generated scenes and delivery images
+inputs/
+output/
+generated_images/
+local/
+history/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.psd
+*.psb
+*.zip
+
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+secrets*
+config.local.*
+.runtime/
+.tools/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+examples/*.local.json
